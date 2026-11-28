@@ -41,7 +41,7 @@ section#login {
     transition-timing-function: ease;
 }
 
-section#login >div#imagem {
+section#login > div#imagem {
     display: block;
     background: #5F2C82 url(../imagens/pexels-suki-lee-110686949-38495249\(1\).jpg) no-repeat;
     height: 200px;
@@ -64,15 +64,45 @@ div#formulario > p {
 
 form > div.campo {
     background-color: #5F2C82;
-    display: block;
+    border: 2px solid #5F2C82;
+    display: flex;
+    align-items: center;
     width: 100%;
     height: 40px;
-    border-radius: 5px;
+    border-radius: 8px;
     margin: 5px 0px;
+    overflow: hidden;
 }
 
 div.campo > label {
     display: none;
+}
+
+div.campo > span {
+    color: white;
+    font-size: 1.5em;
+    width: 40px;
+    text-align: center;
+}
+
+div.campo > input {
+    background-color: #49A09D;
+    font-size: 1em;
+    flex: 1;
+    height: 100%;
+    border: 0px;
+    border-radius: 8px;
+    padding: 0px 8px;
+    color: white;
+}
+
+div.campo > input::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+div.campo > input:focus-within {
+    background-color: white;
+    border: none;
 }
 
 form > input[type=submit] {
@@ -85,6 +115,7 @@ form > input[type=submit] {
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    margin-top: 5px;
 }
 
 form > input[type=submit]:hover {
@@ -110,6 +141,9 @@ form > a.botao:hover {
     background-color: #65dbd7;
 }
 
-form > a.botao > i {
-    font-size: 0.8em;
+form > a.botao > span {
+    padding-left: 10px;
+    font-size: 1em;
+    vertical-align: middle;
+    color: black;
 }
